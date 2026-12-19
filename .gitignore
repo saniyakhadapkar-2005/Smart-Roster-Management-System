@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.log
+.streamlit/secrets.toml
+# keep the database and its safety backups under version control only if you want to:
+# roster.db
+# Database backups
+backups/
+roster_backup_jan2027.db
