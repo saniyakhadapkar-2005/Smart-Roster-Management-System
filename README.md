@@ -123,3 +123,30 @@ I would migrate from SQLite to PostgreSQL, optimize database queries and indexes
 ### 8. If you had one additional week to work on this, what would you improve first?
 
 I would prioritize persistent database storage, backup allocation, improved coverage-gap resolution, additional edge-case testing and deployment monitoring to make the application more reliable and scalable.
+
+
+
+
+##screenshots
+1. Login Page :
+
+<img width="1500" height="1000" alt="01_login_admin" src="https://github.com/user-attachments/assets/c675de16-704d-4d50-b0a4-06b54a9978a7" />
+
+
+2. Admin Dashboard :
+
+<img width="1500" height="1000" alt="03_admin_dashboard" src="https://github.com/user-attachments/assets/d6ddced1-c4c1-42c1-9b1b-388582127a85" />
+
+3. Gap Analysis :
+
+<img width="1500" height="1000" alt="04_gap_analysis" src="https://github.com/user-attachments/assets/a7372391-cfb8-4952-8282-8ac923e16603" />
+
+4. Employee Leave :
+
+<img width="1500" height="1000" alt="08_employee_leave" src="https://github.com/user-attachments/assets/c41ba043-b6d4-42d7-872d-512022ac5e40" />
+
+
+
+
+
+
